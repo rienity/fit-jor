@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "name": "Hungry Korean",
+    "cuisine": "韓式",
+    "area": "旺角",
+    "lat": 22.3193,
+    "lng": 114.1694,
+    "meals": [
+      {
+        "name": "大醬豆腐湯配飯",
+        "price": "68-78",
+        "calories": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "tip": "避免飲晒湯底，減少鈉攝取",
+        "data_source": "estimated"
+      }
+    ],
+    "ig_source": ""
+  },
+  {
+    "id": 2,
+    "name": "天天海南雞飯",
+    "cuisine": "中式",
+    "area": "旺角",
+    "lat": 22.3182,
+    "lng": 114.1700,
+    "meals": [
+      {
+        "name": "海南雞飯去皮",
+        "price": null,
+        "calories": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "tip": "去皮、可考慮少飯",
+        "data_source": "estimated"
+      }
+    ],
+    "ig_source": ""
+  },
+  {
+    "id": 3,
+    "name": "Poke Go",
+    "cuisine": "Poke",
+    "area": "旺角",
+    "lat": 22.3210,
+    "lng": 114.1680,
+    "meals": [
+      {
+        "name": "吞拿魚夏威夷蓋飯",
+        "price": null,
+        "calories": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "tip": "留意 sauce 份量",
+        "data_source": "estimated"
+      }
+    ],
+    "ig_source": ""
+  },
+  {
+    "id": 4,
+    "name": "翡翠拉麵小籠包",
+    "cuisine": "中式",
+    "area": "銅鑼灣",
+    "lat": 22.2793,
+    "lng": 114.1827,
+    "meals": [
+      {
+        "name": "清炒河蝦仁配飯",
+        "price": null,
+        "calories": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "tip": "高蛋白中式選擇",
+        "data_source": "estimated"
+      }
+    ],
+    "ig_source": ""
+  },
+  {
+    "id": 5,
+    "name": "大快活",
+    "cuisine": "中式",
+    "area": "全港",
+    "lat": 22.3200,
+    "lng": 114.1690,
+    "meals": [
+      {
+        "name": "舞茸昆布汁雞胸紅米飯",
+        "price": null,
+        "calories": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "tip": "連鎖店，容易搵到",
+        "data_source": "estimated"
+      }
+    ],
+    "ig_source": ""
+  },
+  {
+    "id": 6,
+    "name": "Grove Sandwich",
+    "cuisine": "西式",
+    "area": "中環",
+    "lat": 22.2820,
+    "lng": 114.1550,
+    "meals": [
+      {
+        "name": "慢煮辣雞胸配濃湯螺絲粉",
+        "price": null,
+        "calories": null,
+        "protein_g": null,
+        "carbs_g": null,
+        "fat_g": null,
+        "tip": "留意湯底 / sauce",
+        "data_source": "estimated"
+      }
+    ],
+    "ig_source": ""
+  }
+]
